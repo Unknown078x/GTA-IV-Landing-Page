@@ -3,6 +3,8 @@ import { useGSAP } from '@gsap/react'
 import gsap from "gsap";
 import 'remixicon/fonts/remixicon.css'
 
+
+const BASE = import.meta.env.BASE_URL;
 function App() {
 
   let [content, setContent] = useState(false);
@@ -105,7 +107,11 @@ function App() {
               </g>
             </mask>
           </defs>
-          <image className="masked-image" href="/images/bg.png" mask="url(#viMask)" />
+          <image
+  className="masked-image"
+  href={`${BASE}images/bg.png`}
+  mask="url(#viMask)"
+/>
         </svg>
       </div>
       {content && <div id='main'>
@@ -123,27 +129,27 @@ function App() {
        
         
           <div className="images">
-            <img className='img sky' src="/images/sky.png" alt="" />
-            <img className='img bg' src="/images/bg.png" alt="" />
+    <img className='img sky' src={`${BASE}images/sky.png`} alt="" />
+            <img className='img bg' src={`${BASE}images/bg.png`} alt="" />
              <div id="textt">
           <h1 className='h1 h'>grand</h1>
           <h1 className='h2 h'>theft</h1>
           <h1 className='h3 h'>auto</h1>
         </div>
-            <img className='girl' src="/images/girlbg.png" alt="" />
+           <img className='girl' src={`${BASE}images/girlbg.png`} alt="" />
           </div>
           <div id="bottom">
             <div className="icn">
               <i className="ri-arrow-down-long-line"></i>
               <h3>Scroll Down</h3>
               </div>
-              <img src="/images/ps5.png" alt="" />
+              <img src={`${BASE}images/ps5.png`} alt="" />
           </div>
         </div>
         <div id="next">
           <div className="contain">
             <div className="left">
-            <img src="/images/imag.png" alt="" />
+           <img src={`${BASE}images/imag.png`} alt="" />
           </div>
           <div className="right">
           <h1>THE NEXT CHAPTER BEGINS</h1>
