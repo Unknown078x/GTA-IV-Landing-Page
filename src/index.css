@@ -1,0 +1,244 @@
+@font-face {
+  font-family: "pricedown";
+  src: url("/images/pricedown.otf");
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+  font-family: "pricedown";
+}
+
+
+.svgg{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100% ;
+  height: 100vh;
+  overflow: hidden;
+  background: #000;
+}
+
+
+
+.masked-image{
+  height: 100%;
+  width: 100%;
+}
+
+#main{
+  width: 100%;
+  transform: rotate(-10deg) scale(1.6);
+  /* color: white; */
+}
+
+#main .landingg{
+  background-color: black;
+  height: 100vh;
+  width: 100%;
+}
+
+#main .landingg .navv{
+  height: 45px;
+  width: 100%;
+  /* background-color: red; */
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  left: 0;
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+#main .landingg .navv .lines{
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 14px;
+  cursor: pointer;
+}
+
+
+#main .landingg .navv .lines .line{
+  height: 1.5px;
+  background-color: white;
+  
+}
+#main .landingg .navv .lines .l1{
+width: 20px;
+}
+
+#main .landingg .navv .lines .l2{
+  width: 15px;
+}
+
+#main .landingg .navv .lines .l3{
+  width: 10px;
+}
+
+
+#main .landingg .navv h3{
+  font-size: 5vh;
+  color: white;
+}
+
+#main .landingg .images{
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+#main .landingg .images .img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: absolute;
+  /* top: 0;
+  left: 0; */
+}
+#main .landingg .images .sky{
+  transform: scale(1.5) rotate(-20deg);
+}
+#main .landingg .images .bg{
+  transform: scale(1.8) rotate(-5deg);
+}
+#main .landingg .images .girl{
+  position: absolute;
+  bottom: -85%;
+  left: 45%;
+
+  transform: scale(1.2) translateX(-59.6%) rotate(-10deg);
+}
+
+#textt{
+  position: absolute;
+  top: 0%;
+  left: 40%;
+  /* transform: translateX(-50%); */
+  color: white;
+line-height: 90px;
+}
+#textt .h{
+  font-size: 14vh;
+}
+#textt .h1{
+  margin-left: -50px;
+  
+}
+#textt .h2{
+  margin-left: 95px;
+}
+#textt .h3{
+  margin-left: -50px;
+  
+}
+
+#bottom{
+  padding: 35px;
+  width: 100%;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+background: linear-gradient(to top, black, transparent);
+color: white;
+}
+#bottom .icn{
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+#bottom i{
+  font-size: 18px;
+  font-weight: 600;
+}
+#bottom .icn h3{
+  font-weight: 300;
+  font-size: 16px;
+}
+
+#bottom img{
+  height: 50px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+}
+
+#next{
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+#next .contain{
+  /* background-color: red; */
+  height: 85%;
+  display: flex;
+
+  width: 100%;
+}
+#next .contain .left{
+  width: 50%;
+  height: 100%;
+  position: relative;
+}
+#next .contain .left img{
+  height: 100%;
+  /* width: 100%; */
+  position: absolute;
+  top: 50%;
+  
+  left: 50%;
+  transform: translate(-50%,-50%) scale(1.2);
+
+}
+#next .contain .right{
+  color: white;
+  width: 50%;
+  
+}
+
+#next .contain .right h1{
+  font-size: 8vh;
+}
+
+#next .contain .right h2{
+  font-size: 7vh;
+  margin-left: 13vh;
+}
+
+#next .contain .right p{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-top: 5vh;
+  font-size: 3vh;
+  width: 70%;
+  line-height: 25px;
+  font-weight: 100;
+}
+
+#next .contain .right button{
+  padding: 17px;
+  border-radius: 2px;
+  margin-top: 5vh;
+  background-color: rgb(255, 183, 0);
+  outline: none;
+  border: none;
+  font-size: 5vh;
+  font-family: "pricedown";
+  cursor: pointer;
+}
